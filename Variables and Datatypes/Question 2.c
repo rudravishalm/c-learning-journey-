@@ -1,4 +1,4 @@
-// calculate the side of square 
+// calculate the area of square 
 
 #include<stdio.h>
 int main () {
